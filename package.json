@@ -17,13 +17,13 @@
     "@dnd-kit/sortable": "^10.0.0",
     "@dnd-kit/utilities": "^3.2.2",
     "@tailwindcss/vite": "^4.3.5",
-    "openai": "^7.77.0",
+    "openai": "^7.82.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "tailwindcss": "^4.1.18",
     "uuid": "^14.0.2",
     "zod": "^4.6.7",
-    "zustand": "^5.1.0"
+    "zustand": "^5.1.1"
   },
   "devDependencies": {
     "@testing-library/jest-dom": "^8.0.0",
@@ -32,13 +32,13 @@
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.3.1",
+    "@vitejs/plugin-react": "^6.4.0",
     "@vitest/coverage-v8": "^5.1.2",
     "jsdom": "^31.3.0",
-    "oxlint": "^1.98.0",
+    "oxlint": "^1.99.0",
     "sharp": "^0.35.6",
-    "typescript": "~7.0.2",
-    "vite": "^8.4.4",
+    "typescript": "~7.1.2",
+    "vite": "^8.4.5",
     "vitest": "^5.0.3"
   }
 }
